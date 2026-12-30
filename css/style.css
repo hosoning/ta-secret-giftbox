@@ -1094,7 +1094,7 @@ body.modal-open { overflow: hidden; }
 .search-box { width: 100%; padding: 12px 14px 12px 40px; font-size: 15px; -webkit-appearance: none; appearance: none; }
 .filter-tabs { scrollbar-width: none; }
 .filter-tabs::-webkit-scrollbar { display: none; }
-.filter-tab { font-family: inherit; min-height: 34px; }
+.filter-tab { font-family: inherit; min-height: 44px; }
 .gift-item { width: 100%; text-align: left; font-family: inherit; color: inherit; }
 .gift-item .item-icon {
   width: 46px; height: 46px;
@@ -1155,7 +1155,7 @@ body.modal-open { overflow: hidden; }
 .toast-action {
   border: none; border-radius: 999px;
   background: var(--green-dark); color: var(--gold-soft);
-  padding: 6px 14px; font-size: 13px; cursor: pointer; min-height: 32px;
+  padding: 6px 14px; font-size: 13px; cursor: pointer; min-height: 40px;
 }
 .noscript { padding: 40px 20px; text-align: center; color: var(--gold-soft); }
 
